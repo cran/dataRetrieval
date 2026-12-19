@@ -4,7 +4,7 @@
 #' queries will return a water year column for the start and end dates
 #' of the data.
 #'
-#' @param rawData the daily- or unit-values datset retrieved from NWISweb. Must
+#' @param rawData the daily- or unit-values dataset retrieved from NWISweb. Must
 #' have at least one of the following columns to add the new water year columns:
 #' `dateTime`, `Date`, `ActivityStartDate`, or `ActivityEndDate`. The date column(s)
 #' can be character, POSIXct, Date. They cannot be numeric.
@@ -16,14 +16,16 @@
 #'
 #' @examples
 #' \donttest{
-#' # nwisData <- readNWISdv("04085427", "00060", "2022-01-01", "2022-06-30")
-#' # nwisData <- addWaterYear(nwisData)
+#' dv <- read_waterdata_daily(monitoring_location_id = "USGS-04085427",
+#'                            parameter_code = "00060",
+#'                            time = c("2022-01-01", "2022-06-30"))
+#' dv <- addWaterYear(dv)
+#' dv$water_year[1:5]
 #'
-#' # wqpData <- readWQPqw("USGS-01594440", "01075", "", "")
-#' # wqpData <- addWaterYear(wqpData)
 #' }
 addWaterYear <- function(rawData) {
   allowedDateColNames <- c(
+    "time",
     "dateTime",
     "Date",
     "ActivityStartDate",
@@ -32,6 +34,7 @@ addWaterYear <- function(rawData) {
     "Activity_EndDate"
   )
   allowedWYColNames <- c(
+    "water_year",
     "waterYear",
     "waterYear",
     "ActivityStartWaterYear",

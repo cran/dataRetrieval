@@ -7,7 +7,7 @@
 addWaterYear(rawData)
 }
 \arguments{
-\item{rawData}{the daily- or unit-values datset retrieved from NWISweb. Must
+\item{rawData}{the daily- or unit-values dataset retrieved from NWISweb. Must
 have at least one of the following columns to add the new water year columns:
 \code{dateTime}, \code{Date}, \code{ActivityStartDate}, or \code{ActivityEndDate}. The date column(s)
 can be character, POSIXct, Date. They cannot be numeric.}
@@ -24,10 +24,11 @@ of the data.
 }
 \examples{
 \donttest{
-# nwisData <- readNWISdv("04085427", "00060", "2022-01-01", "2022-06-30")
-# nwisData <- addWaterYear(nwisData)
+dv <- read_waterdata_daily(monitoring_location_id = "USGS-04085427",
+                           parameter_code = "00060",
+                           time = c("2022-01-01", "2022-06-30"))
+dv <- addWaterYear(dv)
+dv$water_year[1:5]
 
-# wqpData <- readWQPqw("USGS-01594440", "01075", "", "")
-# wqpData <- addWaterYear(wqpData)
 }
 }

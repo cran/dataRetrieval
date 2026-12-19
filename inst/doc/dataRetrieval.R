@@ -210,7 +210,7 @@ flow <- temperatureAndFlow[temperatureAndFlow$parameter_code == "00060",]
 par(mar = c(5, 5, 5, 5)) # sets the size of the plot window
 
 plot(temperature$time, temperature$value,
-  ylab = "Maximum Temperture [C]",
+  ylab = "Maximum Temperature [C]",
   xlab = ""
 )
 par(new = TRUE)
