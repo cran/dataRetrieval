@@ -2,7 +2,7 @@ Package: dataRetrieval
 Type: Package
 Title: Retrieval Functions for USGS and EPA Hydrology and Water Quality
         Data
-Version: 2.7.28
+Version: 2.7.29
 Authors@R: c(
     person("Laura", "DeCicco", role = c("aut","cre"),
             email = "ldecicco@usgs.gov",
@@ -62,7 +62,7 @@ VignetteBuilder: knitr
 BugReports: https://github.com/DOI-USGS/dataRetrieval/issues
 Config/roxygen2/version: 8.1.2
 NeedsCompilation: no
-Packaged: 2026-12-18 19:34:41 UTC; ldecicco
+Packaged: 2026-12-22 16:54:36 UTC; ldecicco
 Author: Laura DeCicco [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-3915-9487>),
   Robert Hirsch [aut] (ORCID: <https://orcid.org/0000-0002-4534-075X>),
@@ -82,4 +82,4 @@ Author: Laura DeCicco [aut, cre] (ORCID:
   Anthony Martinez [ctb] (ORCID: <https://orcid.org/0000-0002-4295-0261>)
 Maintainer: Laura DeCicco <ldecicco@usgs.gov>
 Repository: CRAN
-Date/Publication: 2026-12-19 03:20:02 UTC
+Date/Publication: 2026-12-23 06:52:05 UTC
